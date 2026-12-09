@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#EDEAE4">
+<title>MEZ — ملابس</title>
+<meta name="description" content="MEZ: قطع ملابس قليلة العدد، خامات مصرية، ومقاسات مريحة. اطلب على واتساب.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111114'/%3E%3Ctext x='16' y='22' font-family='Arial Black,Arial' font-size='13' font-weight='900' fill='%23EDEAE4' text-anchor='middle'%3EMEZ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ==================================================================
+     MEZ — موقع الماركة
+     ------------------------------------------------------------------
+     إزاي تعدّل:
+     • المنتجات والأسعار ورقم الواتساب: كلهم في ملف content.js
+     • الكلام اللي في الصفحة دي: معدّل هنا تحت، وكل جزء وراه تعليق بالعربي
+     • الشكل والألوان: style.css (أول ٢٠ سطر فيه ألوان الموقع)
+     ================================================================== -->
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span class="brand__mark">MEZ</span>
+    <span class="brand__sub">ملابس / CAIRO</span>
+  </a>
+  <nav class="nav" aria-label="أقسام الموقع">
+    <a href="#collection">المجموعة</a>
+    <a href="#about">عن MEZ</a>
+    <a href="#order">الطلب</a>
+  </nav>
+  <a class="topbar__cta" data-wa-generic href="#order">اطلب دلوقتي</a>
+</header>
+
+<main id="top">
+
+  <!-- ============ ١. أول الصفحة (الهيرو) ============ -->
+  <section class="hero">
+    <div class="stamp" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1"/>
+        <circle cx="60" cy="60" r="49.5" fill="none" stroke="currentColor" stroke-width=".6" opacity=".55"/>
+        <g class="stamp__ring">
+          <text x="60" y="19" text-anchor="middle">MEZ</text>
+          <text x="60" y="19" text-anchor="middle" transform="rotate(90 60 60)">CLOTHING</text>
+          <text x="60" y="107" text-anchor="middle">2026</text>
+          <text x="60" y="19" text-anchor="middle" transform="rotate(-90 60 60)">CAIRO</text>
+        </g>
+        <path d="M60 45 L63.4 54.2 L73 54.6 L65.4 60.6 L67.9 70 L60 64.6 L52.1 70 L54.6 60.6 L47 54.6 L56.6 54.2 Z" fill="currentColor" opacity=".9"/>
+      </svg>
+    </div>
+
+    <div class="hero__grid">
+      <!-- ↓ اسم الماركة الكبير -->
+      <h1 class="hero__word">MEZ</h1>
+
+      <div class="hero__side">
+        <!-- ↓ الجملة اللي تحت الاسم -->
+        <p class="hero__line">
+          ملابس بتتعمل في مصر، بخامات تتحمل، وبعدد قليل.
+          <span class="hero__line2">مش بنلاحق الموسم. بنعمل قطع تفضل معاك.</span>
+        </p>
+        <div class="hero__meta">
+          <span class="mono">COLLECTION 01</span>
+          <span class="tag">6 قطع / 2026</span>
+          <a class="hero__scroll" href="#collection">شوف المجموعة ↓</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ شريط متحرك ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span class="ticker__set"><span>خامات مصرية</span><i>✳</i><span>كميات محدودة</span><i>✳</i><span>شحن لكل المحافظات</span><i>✳</i><span>استبدال خلال ١٤ يوم</span><i>✳</i><span>دفع عند الاستلام</span><i>✳</i></span>
+      <span class="ticker__set"><span>خامات مصرية</span><i>✳</i><span>كميات محدودة</span><i>✳</i><span>شحن لكل المحافظات</span><i>✳</i><span>استبدال خلال ١٤ يوم</span><i>✳</i><span>دفع عند الاستلام</span><i>✳</i></span>
+    </div>
+  </div>
+
+  <!-- ============ ٢. المجموعة ============ -->
+  <section class="section" id="collection">
+    <div class="section__head">
+      <div>
+        <span class="label"><span class="mono">01</span><span>المجموعة</span></span>
+        <!-- ↓ عنوان المجموعة -->
+        <h2 class="section__title">المجموعة الأولى</h2>
+      </div>
+      <!-- ↓ الكلام اللي جنب العنوان -->
+      <p class="section__note">
+        ست قطع، كل واحدة بمقاسات من S لـ XL. الأسعار شاملة الضريبة، والشحن بيتحدد على الواتساب حسب المحافظة.
+      </p>
+    </div>
+
+    <!-- الكروت بتتبني أوتوماتيك من ملف content.js — تعدّل المنتجات هناك -->
+    <div class="grid" id="product-grid"></div>
+  </section>
+
+  <!-- ============ ٣. عن MEZ ============ -->
+  <section class="section section--invert" id="about">
+    <div class="about">
+      <span class="label"><span class="mono">02</span><span>عن MEZ</span></span>
+      <!-- ↓ الجملة الكبيرة -->
+      <blockquote class="quote">إحنا مش بنعمل موضة.<br>بنعمل قطع تفضل معاك.</blockquote>
+
+      <div class="about__cols">
+        <!-- ↓ الفقرة الأولى -->
+        <p>
+          MEZ بدأت من فكرة بسيطة: ملابس قليلة، معمولة كويس، ومش غالية من غير سبب. كل قطعة بنعملها بعدد محدود، وبخامة نقدر نقول اسمها ومصدرها.
+        </p>
+        <!-- ↓ الفقرة التانية -->
+        <p>
+          بنشتغل مع ورش صغيرة في مصر، وبنختبر كل قطعة قبل ما تنزل: الغسيل، الانكماش، والخياطة. اللي مش عاجبنا مش بنبيعه.
+        </p>
+      </div>
+
+      <!-- ↓ الأرقام/المواصفات — تقدر تشيل أي واحدة أو تزوّد -->
+      <ul class="specs">
+        <li><span class="tag">خامة</span><strong>قطن مصري ٢٤٠ جم</strong></li>
+        <li><span class="tag">تفصيل</span><strong>ورش صغيرة في مصر</strong></li>
+        <li><span class="tag">كمية</span><strong>٥٠ قطعة لكل مقاس</strong></li>
+        <li><span class="tag">استبدال</span><strong>١٤ يوم</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ ٤. الطلب ============ -->
+  <section class="section" id="order">
+    <div class="order">
+      <div class="order__left">
+        <span class="label"><span class="mono">03</span><span>الطلب</span></span>
+        <!-- ↓ عنوان قسم الطلب -->
+        <h2 class="section__title">اطلب في دقيقة</h2>
+        <ol class="steps">
+          <li><span class="mono">01</span><span>اختار القطعة والمقاس من المجموعة فوق.</span></li>
+          <li><span class="mono">02</span><span>دوس «اطلب على واتساب» — الرسالة بتكون مكتوبة وجاهزة، مفيش حاجة تكتبها.</span></li>
+          <li><span class="mono">03</span><span>نأكد المقاس والعنوان، والدفع عند الاستلام.</span></li>
+        </ol>
+      </div>
+
+      <div class="order__card">
+        <span class="mono">WHATSAPP</span>
+        <!-- الرقم ده بيتغير من content.js (أول سطر فيه) -->
+        <a class="order__num" data-wa-number href="#">+20 101 190 6788</a>
+        <a class="btn btn--big" data-wa-generic href="#">افتح واتساب واطلب</a>
+        <ul class="contact">
+          <li><span>انستجرام</span><a data-instagram href="#">@mez.eg</a></li>
+          <li><span>الشحن</span><span>كل محافظات مصر</span></li>
+          <li><span>الرد</span><span>من ١١ الصبح لـ ١٠ بالليل</span></li>
+          <li><span>الدفع</span><span>عند الاستلام</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__word" aria-hidden="true">MEZ</div>
+  <div class="footer__row">
+    <span class="tag">© <span data-year>2026</span> MEZ — كل الحقوق محفوظة</span>
+    <span class="tag">اتعمل في مصر · CAIRO</span>
+    <span class="tag">استبدال خلال ١٤ يوم</span>
+  </div>
+</footer>
+
+<script src="content.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
